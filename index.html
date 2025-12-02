@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>La Bella Vita Restaurant</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #fdfdfd; }
+    header { background: #8B0000; color: white; padding: 20px; text-align: center; }
+    nav { background: #333; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { color: #FFD700; }
+    section { padding: 30px; }
+    h2 { color: #8B0000; }
+    .menu-item { margin-bottom: 15px; }
+    form { max-width: 400px; margin: auto; background: #f4f4f4; padding: 20px; border-radius: 8px; }
+    input, textarea, select { width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 4px; }
+    button { background: #8B0000; color: white; padding: 10px; border: none; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #A52A2A; }
+    img { display: block; margin: 20px auto; border-radius: 8px; }
+    footer { background: #333; color: white; text-align: center; padding: 15px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>La Bella Vita</h1>
+  <p>Authentic Italian Dining Experience</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#menu">Menu</a>
+  <a href="#reservation">Reservations</a>
+  <a href="#feedback">Feedback</a>
+</nav>
+
+<section id="home">
+  <h2>Welcome to La Bella Vita</h2>
+  <p>Enjoy the finest Italian cuisine in a warm and inviting atmosphere.</p>
+  <!-- Hero Image -->
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgu8gYQ1FqtRFQSxhNr2cso0dPqSMSY-ABxA&s" alt="Restaurant" width="600">
+</section>
+
+<section id="menu">
+  <h2>Our Menu</h2>
+  <div class="menu-item"><strong>Bruschetta</strong> - Grilled bread with tomato & basil ($8)</div>
+  <div class="menu-item"><strong>Margherita Pizza</strong> - Classic pizza with mozzarella & basil ($12)</div>
+  <div class="menu-item"><strong>Lasagna</strong> - Layers of pasta, meat, and cheese ($14)</div>
+  <div class="menu-item"><strong>Tiramisu</strong> - Coffee-flavored Italian dessert ($7)</div>
+ 
+
+<section id="reservation">
+  <h2>Reserve a Table</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="tel" placeholder="Phone" required>
+    <input type="date" required>
+    <input type="time" required>
+    <input type="number" placeholder="Guests" required>
+    <button type="submit">Book Now</button>
+  </form>
+</section>
+
+<section id="feedback">
+  <h2>Leave Feedback</h2>
+  <form>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Email">
+    <select>
+      <option>⭐</option>
+      <option>⭐⭐</option>
+      <option>⭐⭐⭐</option>
+      <option>⭐⭐⭐⭐</option>
+      <option>⭐⭐⭐⭐⭐</option>
+    </select>
+    <textarea placeholder="Your Comments"></textarea>
+    <button type="submit">Submit Feedback</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 La Bella Vita Restaurant | Designed with ❤️</p>
+</footer>
+
+</body>
+</html>
